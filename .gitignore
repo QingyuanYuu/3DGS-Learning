@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Dataset (large files, download separately)
+data/
+
+# Training outputs
+outputs_real/
+materials_out/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store

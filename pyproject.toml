@@ -1,0 +1,14 @@
+[project]
+name = "3dgs-learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "gdown>=5.2.1",
+    "matplotlib>=3.10.8",
+    "nerfstudio>=0.3.4",
+    "pillow>=10.0",
+    "pyqt5>=5.15.11",
+    "torch>=2.10.0",
+]
